@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+html {
+    font-family: "Manrope", sans-serif;
+}
+
+:root {
+    --header-bg: #1B2C65;
+    --header-text: #FAC213;
+}
+
+a {
+    text-decoration-thickness: 2px;
+    color: black;
+    font-weight: 600;
+}
+
+header, footer {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    background-color: var(--header-bg);
+    color: var(--header-text);
+    height: 5vh;
+    padding-left: 2vw;
+    gap: 3vw;
+    width: 100%;
+}
+
+.listaCentros {
+    display: flex;
+    flex-direction: column;
+    border-left: 5px solid var(--header-bg);
+    border-right: 5px solid var(--header-bg);
+    margin: 5vw;
+    min-height: 70vh; 
+}
+.carrusel {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 3vh;
+}
+
+.carruselImg {
+    width: 80vw;
+    height: auto;
+}
+
+.listaCentros {
+    display: flex;
+    flex-direction: column;
+    border-left: 5px solid var(--header-bg);
+    border-right: 5px solid var(--header-bg);
+    margin: 5vw;
+    min-height: 70vh;
+    flex: 1; 
+}
+.listaCentros ul {
+    align-self: center;
+    width: fit-content;
+    list-style-position: inside;
+    text-align: left;
+}
+
+.listaCentros ul li {
+    list-style: none;
+    margin-bottom: 10px;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.listaCentros {
+    flex: 1; 
+}
+
+.titulo-recuadro {
+    background-color: var(--header-bg);
+    color: white;
+    padding: 20px 40px;
+    margin: 30px auto;
+    width: fit-content;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
